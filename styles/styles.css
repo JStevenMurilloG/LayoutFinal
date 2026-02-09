@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.hero {
+  height: 60vh;
+  background-image: url("../assets/images/angel.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__title {
+  color: white;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  letter-spacing: 6px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.hero__title span {
+  font-weight: 900;
+}
+
+.block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+  padding: 70px 0;
+}
+
+.block__text {
+  flex: 1;
+}
+
+.block__media {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.block__title {
+  font-size: 2.2rem;
+  line-height: 1.1;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.accent {
+  color: rgb(238, 92, 116);
+}
+
+.block__p {
+  max-width: 380px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 18px;
+}
+
+.card-img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 10px 22px;
+  border-radius: 999px;
+  background-color: rgb(238, 92, 116);
+  color: white;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.banner {
+  height: 45vh;
+  background-image: url("../assets/images/raptis.png");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+}
+
+.banner__content {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.banner__spacer {
+  flex: 1;
+}
+
+.banner__text {
+  flex: 1;
+  color: white;
+  padding: 0 0 0 20px;
+}
+
+.banner__title {
+  font-size: 2.4rem;
+  line-height: 1.1;
+  font-weight: 900;
+  margin-bottom: 14px;
+}
+
+.banner__p {
+  max-width: 420px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.footer {
+  background-color: rgb(238, 92, 116);
+  color: white;
+  padding: 40px 0 18px;
+}
+
+.footer__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer__col h4 {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.footer__col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer__col li {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.footer__bottom {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+}
